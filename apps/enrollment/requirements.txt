@@ -7,6 +7,6 @@ scikit-learn==1.9.1
 numpy==2.5.4
 scipy==1.18.1
 pydantic==2.14.3
-httpx==0.28.1
+httpx==0.29.0
 pytest==9.2.0
 anyio==4.16.0
